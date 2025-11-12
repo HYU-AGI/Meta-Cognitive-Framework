@@ -28,7 +28,7 @@ pip install -r requirements.txt
 
 실행 후
 
-charome, edge 등의 브라우저에서
+chrome, edge 등의 브라우저에서
 
 ```text
 http://127.0.0.1:7860
@@ -36,7 +36,7 @@ http://127.0.0.1:7860
 
 주소를 입력합니다.
 
-### Step 2. 웹페이지에서 튜닝된 모델과 대화합니다.
+### Step 2. 웹페이지에서 튜닝된 모델과 대화
 
 ![image](./img/gradio2.png)
 
