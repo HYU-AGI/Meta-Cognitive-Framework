@@ -1,1 +1,4 @@
 model_upload.py
+./qwen14b-tuned
+./tinyllama-tuned
+temp/

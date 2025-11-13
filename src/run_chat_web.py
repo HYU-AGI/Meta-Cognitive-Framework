@@ -4,7 +4,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 import os
 from typing import List, Tuple, Dict, Generator
 
-# os.environ["CUDA_VISIBLE_DEVICES"] = "0,1"
+#os.environ["CUDA_VISIBLE_DEVICES"] = "0,1"
 
 # --- 1. 모델 및 토크나이저 로드 (스크립트 시작 시 한 번만) ---
 print("Loading model and tokenizer...")

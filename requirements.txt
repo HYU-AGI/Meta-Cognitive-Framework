@@ -1,4 +1,10 @@
-torch
-transformers
-accelerate
+
+transformers>=4.44.0
+accelerate>=0.30.0
 gradio
+datasets>=2.20.0
+bitsandbytes
+peft
+trl
+sentencepiece
+einops
