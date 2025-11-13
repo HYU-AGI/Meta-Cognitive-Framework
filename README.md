@@ -10,7 +10,7 @@
 end-to-end 파이프라인을 제공합니다
 
 ## 💡 예시
-![image](./img/example.png)
+![image](./img/example01.png)
 
 위 그림과 같이, Meta-Cognitive-Framework는 다음 세 층위의 모듈을 하나의 순환 구조로 묶습니다.
 
