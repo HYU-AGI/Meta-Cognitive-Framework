@@ -38,7 +38,7 @@ http://127.0.0.1:7860
 
 ### Step 2. 웹페이지에서 튜닝된 모델과 대화
 
-![image](./img/gradio2.png)
+![image](./img/gradio3.png)
 
 ## 🧠 Meta-Cognitive-Framework 작동 원리
 
