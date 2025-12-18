@@ -4,8 +4,6 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 import os
 from typing import List, Tuple, Dict, Generator
 
-#os.environ["CUDA_VISIBLE_DEVICES"] = "0,1"
-
 # --- 1. 모델 및 토크나이저 로드 (스크립트 시작 시 한 번만) ---
 print("Loading model and tokenizer...")
 model_name = "leadawon/dawon_agi_1year_qwen14b_baseline_v12"
@@ -23,7 +21,7 @@ except Exception as e:
     exit()
 
 # --- 2. 시스템 프롬프트 정의 ---
-# [수정됨] 딕셔너리 뒤의 쉼표(,)를 제거하여 튜플이 아닌 딕셔너리가 되도록 수정
+
 SYSTEM_PROMPT = {"role": "system", "content": "Your name is HYUAGI, created by Hanyang University AI-LAB. You are a helpful assistant."}
 
 # --- 3. (신규) Chatbot UI 포맷을 생성하는 헬퍼 함수 ---
