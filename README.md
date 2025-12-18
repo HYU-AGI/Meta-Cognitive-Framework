@@ -19,14 +19,45 @@ end-to-end 파이프라인을 제공합니다
 - Self-Evolver 계열: Meta Score 기반 메타데이터 구축, Multi-Objective RL, Continual Learning
 
 ## ⚙️ Requirements
-To install requirements:
+
+### Prerequisites
+This project integrates multiple submodules. Make sure to clone with submodules or initialize them after cloning:
+
+```bash
+# Option 1: Clone with submodules
+git clone --recursive https://github.com/HYU-AGI/Meta-Cognitive-Framework.git
+
+# Option 2: Initialize submodules after cloning
+git clone https://github.com/HYU-AGI/Meta-Cognitive-Framework.git
+cd Meta-Cognitive-Framework
+git submodule update --init --recursive
 ```
+
+### Install Dependencies
+To install requirements:
+```bash
 # 가상 환경 생성
 conda create -n agivenv python=3.10 -y
 conda activate agivenv
 
 # 패키지 설치
 pip install -r requirements.txt
+```
+
+**Submodules Included:**
+- `Certain-Uncertain-Classifier`: Classifies input as certain (model knowledge) or uncertain (needs external knowledge)
+- `Rating-and-Filtering-method-RAG`: Filters high-quality RAG context
+- `Open-Close-ended-Prompt-Module-Library`: Prompt templates for different task types
+- `Meta-Prompting-Framework-for-Automatic-Prompt-Strategy`: Automatic prompt strategy planning
+- `Perplexity-based-Confidence-Scoring` & `Ensemble-Meta-Scoring`: Response quality evaluation
+- `Meta-Scorer`: Comprehensive evaluation with socio-technical metrics
+- `Multi-Objective-Reinforcement-Learning`: Multi-objective policy optimization
+- `Continual-Learning-for-Model-Improvement`: Prevents catastrophic forgetting
+
+**GPU Configuration:**
+By default, the model uses all available GPUs. To specify GPUs:
+```bash
+CUDA_VISIBLE_DEVICES=0,1 ./script/run_chat_web.sh
 ```
 
 ## 💻 Running Meta-Cognitive-Framework
