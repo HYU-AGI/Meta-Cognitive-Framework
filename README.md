@@ -1,4 +1,4 @@
-# AGI 발현을 위한 Self-Evolver에 대한 연구 개발 내용 4종 Github 공개
+# AGI 발현을 위한 Self-Evolver에 대한 연구 개발 내용 Github 공개
 ## Meta-Cognitive-Framework
 메타인지적 순환 구조 통합 프레임워크 구조
 
